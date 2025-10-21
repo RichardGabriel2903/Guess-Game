@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jogo da Adivinhação</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card" role="main">
+    <h1>Jogo da Adivinhação</h1>
+    <p class="lead">
+      Escolha um número entre <strong>1</strong> e <strong>100</strong>.
+      O computador responderá apenas se o número é <em>maior</em> ou <em>menor</em>.
+      Que o sussurro das dicas te guie.
+    </p>
+
+    <div class="controls" aria-live="polite">
+      <input id="guess" type="number" min="1" max="100" placeholder="Digite um número (1–100)" autocomplete="off">
+      <button id="btnGuess">Adivinhar</button>
+      <button id="btnRestart" class="secondary" aria-label="Reiniciar jogo">Reiniciar</button>
+    </div>
+
+    <div class="hint" id="hint" aria-live="polite"></div>
+    <div class="meta">
+      Tentativas: <span id="attempts">0</span> ·
+      Recorde: <span id="record">—</span> ·
+      Intervalo: <span class="flash" id="range">1–100</span>
+    </div>
+
+    <div class="footer">
+      Dica: pressione <kbd>Enter</kbd> para enviar o palpite.
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
